@@ -15,7 +15,7 @@ coil = "3.6.3"
 materialIconsCore = "1.7.8"
 # Google Mobile Ads Next-Gen SDK and the AppLovin adapter verified with it.
 gmaNextGen = "1.7.0"
-applovinAdapter = "13.7.0.0"
+applovinAdapter = "13.7.1.0"
 appsflyer = "7.0.4"
 installReferrer = "2.2"
 facebook = "19.0.1"
